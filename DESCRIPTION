@@ -1,0 +1,19 @@
+Package: flowjoexport
+Type: Package
+Title: Export Cytometry Gates as FlowJo Workspaces
+Version: 0.1.0
+Authors@R: person("mkazbekov", role = c("aut", "cre"),
+    email = "mkazbekov@users.noreply.github.com")
+Author: mkazbekov [aut, cre]
+Maintainer: mkazbekov <mkazbekov@users.noreply.github.com>
+Description: Writes FlowJo-compatible workspace files from cytometry samples,
+    compensation matrices, and rectangle or polygon gates. The package can
+    inspect FCS files and flowCore objects when flowCore is installed, while
+    its workspace writer and validator use only base R.
+License: file LICENSE
+URL: https://github.com/mkazbekov/Export-as-FlowJo-Workspace
+BugReports: https://github.com/mkazbekov/Export-as-FlowJo-Workspace/issues
+Encoding: UTF-8
+Depends: R (>= 4.2.0)
+Imports: methods
+Suggests: flowCore
